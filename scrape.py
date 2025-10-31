@@ -3,6 +3,22 @@
 # python -m pip install beautifulsoup4
 # => parse html
 
+
+# install git
+# go to git bash
+# git config --global user.name "Pushpa Raj Poudel"
+# git config --global user.email "pushpa.poudel3@gmail.com"
+
+# git init
+# git status => if you want to check whare are the status of files
+#d git  diff => if you wan to check what are the chanes
+# git add .
+#d gti commit -m "your message"
+# create repository in githum
+# copy paste git code from github
+
+
+
 import json
 import requests
 from bs4 import BeautifulSoup
